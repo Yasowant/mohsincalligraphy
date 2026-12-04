@@ -77,6 +77,7 @@ export const gallery: {
 }[] = [
   { title: "Certificates of appreciation", category: "Certificates", sample: "Award names", image: "/gallery/certificates-appreciation-awards.jpg" },
   { title: "Conference certificates (IRACON 2025)", category: "Certificates", sample: "Quiz master names", image: "/gallery/certificates-ira-quiz.jpg" },
+  { title: "Lokmat National Conclave certificates", category: "Certificates", sample: "Participant names", image: "/gallery/certificates-lokmat-conclave.jpg" },
   { title: "Seminar invitation names", category: "Certificates", sample: "Guest names", image: "/gallery/certificates-seminar-invites.jpg" },
   { title: "Wedding invitation", category: "Wedding", sample: "Aarav & Meera", image: "/gallery/wedding-invitation.jpg" },
   { title: "Name frame", category: "Names", sample: "Ananya", image: "/gallery/name-frame.jpg" },
