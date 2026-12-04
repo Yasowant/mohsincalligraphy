@@ -94,6 +94,11 @@ export const gallery: {
 // Real public Google reviews (from the business's Google Maps listing).
 export const testimonials = [
   {
+    name: "Yash N",
+    tag: "Calligraphy order",
+    text: "Got beautiful calligraphy done by Mohsin ji. The strokes were neat and elegant, and he paid great attention to every detail. Very humble and friendly person, and the work was delivered on time.",
+  },
+  {
     name: "Diwakar Kumar",
     tag: "Custom piece",
     text: "The craftsmanship, attention to detail, and artistic flair are simply outstanding. Every stroke is precise and elegant, showing true mastery of the art form.",
@@ -117,11 +122,6 @@ export const testimonials = [
     name: "Anushka Saxena",
     tag: "Event calligraphy",
     text: "Their work was the talk of the evening, and I received countless compliments. Thank you for making our special day even more memorable!",
-  },
-  {
-    name: "Amit Kumar Bhontle",
-    tag: "Calligraphy order",
-    text: "The work is beautiful, clean, and very professionally done. The attention to detail and finishing is truly impressive.",
   },
 ];
 
