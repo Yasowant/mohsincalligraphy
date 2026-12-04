@@ -11,13 +11,13 @@ export default function Testimonials() {
           light
           eyebrow="Kind words"
           title="Loved by our customers"
-          subtitle={`Rated ${site.rating} out of 5 across ${site.reviewCount} Google reviews.`}
+          subtitle={`Rated ${site.rating} out of 5 across ${site.reviewCount} Google reviews, with 263 of them five stars.`}
         />
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((t, i) => (
-            <Reveal key={t.name} delay={i * 120}>
-              <figure className="flex h-full flex-col rounded-sm border border-paper/10 bg-paper/[0.04] p-8 sm:p-10">
-                <span className="font-display text-7xl leading-none text-gold/50" aria-hidden="true">
+            <Reveal key={t.name} delay={(i % 3) * 120}>
+              <figure className="flex h-full flex-col rounded-sm border border-paper/10 bg-paper/[0.04] p-8">
+                <span className="font-display text-6xl leading-none text-gold/50" aria-hidden="true">
                   &ldquo;
                 </span>
                 <div className="flex text-gold-light" aria-label="5 stars">
@@ -25,7 +25,7 @@ export default function Testimonials() {
                     <StarIcon key={k} className="h-4 w-4" />
                   ))}
                 </div>
-                <blockquote className="mt-5 flex-1 font-display text-xl leading-relaxed text-paper/90 sm:text-2xl">
+                <blockquote className="mt-5 flex-1 font-display text-xl leading-relaxed text-paper/90">
                   {t.text}
                 </blockquote>
                 <figcaption className="mt-8 flex items-center gap-3">
@@ -34,7 +34,7 @@ export default function Testimonials() {
                   </span>
                   <span>
                     <span className="block text-paper">{t.name}</span>
-                    <span className="block text-xs text-paper/50">Google review</span>
+                    <span className="block text-xs text-paper/50">Google review · {t.tag}</span>
                   </span>
                 </figcaption>
               </figure>

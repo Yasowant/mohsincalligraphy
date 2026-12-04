@@ -20,13 +20,11 @@ export const site = {
     country: "IN",
   },
   geo: { lat: 28.5388481, lng: 77.2168129 },
-  mapsUrl:
-    "https://www.google.com/maps/place/Mohsin's+Calligraphy/@28.5388481,77.2168129,17z",
-  reviewUrl:
-    "https://www.google.com/maps/place/Mohsin's+Calligraphy/@28.5388481,77.2168129,17z",
+  mapsUrl: "https://maps.google.com/?cid=17383739507162592101",
+  reviewUrl: "https://maps.google.com/?cid=17383739507162592101",
   hours: "Open till 10:00 PM · call to confirm timings",
   rating: 4.9,
-  reviewCount: 269,
+  reviewCount: 271,
   logo: "/logo-gold.png",
   logoDark: "/logo-dark.png",
   profileImage: "/about-work.jpg",
@@ -96,12 +94,34 @@ export const gallery: {
 // Real public Google reviews (from the business's Google Maps listing).
 export const testimonials = [
   {
-    name: "Sakshi Singh",
-    text: "Absolutely loved the work! The calligraphy was elegant, neat, and full of character. You can really see the passion and effort behind every stroke. Would definitely recommend to anyone looking for quality calligraphy.",
+    name: "Diwakar Kumar",
+    tag: "Custom piece",
+    text: "The craftsmanship, attention to detail, and artistic flair are simply outstanding. Every stroke is precise and elegant, showing true mastery of the art form.",
   },
   {
-    name: "Shahid Rasool",
-    text: "The calligrapher showcased exceptional skill and creativity. Their attention to detail and personalized approach made the entire experience truly memorable.",
+    name: "Mahendranath Gunti",
+    tag: "Daughter's birthday",
+    text: "From custom invitations to decorative signage, the calligraphy added a unique and sophisticated touch to the occasion. Guests were mesmerized by the beauty of the calligraphy.",
+  },
+  {
+    name: "Sakshi Singh",
+    tag: "Calligraphy order",
+    text: "Absolutely loved the work! The calligraphy was elegant, neat, and full of character. You can really see the passion and effort behind every stroke.",
+  },
+  {
+    name: "Rohit Adlakha",
+    tag: "Wedding gift",
+    text: "I have experienced many personalized services, but the professionalism, work ethic, and skills Mohsin's demonstrates are unparalleled.",
+  },
+  {
+    name: "Anushka Saxena",
+    tag: "Event calligraphy",
+    text: "Their work was the talk of the evening, and I received countless compliments. Thank you for making our special day even more memorable!",
+  },
+  {
+    name: "Amit Kumar Bhontle",
+    tag: "Calligraphy order",
+    text: "The work is beautiful, clean, and very professionally done. The attention to detail and finishing is truly impressive.",
   },
 ];
 
