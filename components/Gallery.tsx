@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { gallery } from "@/lib/site";
+import { gallery, site } from "@/lib/site";
 import SectionHeading from "./SectionHeading";
 
 const categories = ["All", "Wedding", "Names", "Logos", "Scripts", "Gifts"] as const;
@@ -12,7 +12,7 @@ function Artwork({ item, large = false }: { item: (typeof gallery)[number]; larg
     return (
       <Image
         src={item.image}
-        alt={item.title}
+        alt={`${item.title}: ${item.category.toLowerCase()} calligraphy by ${site.name}`}
         fill
         sizes={large ? "90vw" : "(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"}
         className="object-cover"
@@ -69,7 +69,10 @@ export default function Gallery() {
               key={c}
               role="tab"
               aria-selected={active === c}
-              onClick={() => setActive(c)}
+              onClick={() => {
+                setActive(c);
+                setLightbox(null);
+              }}
               className={`rounded-full px-5 py-2 text-sm transition ${
                 active === c ? "bg-ink text-paper" : "border border-ink/15 text-ink/70 hover:border-gold hover:text-ink"
               }`}
@@ -97,6 +100,17 @@ export default function Gallery() {
             </button>
           ))}
         </div>
+        <p className="mt-12 text-center text-muted">
+          Want more designs, or something made just for you?{" "}
+          <a
+            href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hello Mohsin ji, please share more samples of your calligraphy work.")}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-maroon underline decoration-gold underline-offset-4 hover:text-ink"
+          >
+            Ask for samples on WhatsApp
+          </a>
+        </p>
       </div>
 
       {lightbox !== null && items[lightbox] && (

@@ -27,6 +27,8 @@ export const site = {
   hours: "Open till 10:00 PM · call to confirm timings",
   rating: 4.9,
   reviewCount: 269,
+  profileImage: "/artist-profile.jpg",
+  ogImage: "/og-image.jpg",
   instagram: "", // e.g. "https://www.instagram.com/..."
 };
 
@@ -63,23 +65,26 @@ export const services = [
   },
 ];
 
-// Replace these placeholders with real photos: put images in /public/gallery
-// and set `image: "/gallery/your-photo.jpg"` on each item.
+// Gallery images live in /public/gallery. To add a real photo, drop it in that folder
+// and add an item here with `image: "/gallery/your-photo.jpg"`.
 export const gallery: {
   title: string;
   category: "Wedding" | "Names" | "Logos" | "Scripts" | "Gifts";
   sample: string;
   image?: string;
 }[] = [
-  { title: "Wedding invitation", category: "Wedding", sample: "Aarav & Meera" },
-  { title: "Name frame", category: "Names", sample: "Ananya" },
-  { title: "Café wordmark", category: "Logos", sample: "Chai Story" },
-  { title: "Urdu verse", category: "Scripts", sample: "محبت" },
-  { title: "Anniversary gift", category: "Gifts", sample: "Forever Yours" },
-  { title: "Envelope lettering", category: "Wedding", sample: "Mr. & Mrs. Kapoor" },
-  { title: "Family name plate", category: "Names", sample: "The Sharmas" },
-  { title: "Hindi calligraphy", category: "Scripts", sample: "प्रेम" },
-  { title: "Boutique logo", category: "Logos", sample: "Zara Atelier" },
+  { title: "Wedding invitation", category: "Wedding", sample: "Aarav & Meera", image: "/gallery/wedding-invitation.jpg" },
+  { title: "Name frame", category: "Names", sample: "Ananya", image: "/gallery/name-frame.jpg" },
+  { title: "Café wordmark", category: "Logos", sample: "Chai Story", image: "/gallery/cafe-wordmark.jpg" },
+  { title: "Urdu verse", category: "Scripts", sample: "محبت", image: "/gallery/urdu-verse.jpg" },
+  { title: "Anniversary gift", category: "Gifts", sample: "Forever Yours", image: "/gallery/anniversary-gift.jpg" },
+  { title: "Envelope lettering", category: "Wedding", sample: "Mr. & Mrs. Kapoor", image: "/gallery/envelope-lettering.jpg" },
+  { title: "Family name plate", category: "Names", sample: "The Sharmas", image: "/gallery/family-name-plate.jpg" },
+  { title: "Hindi calligraphy", category: "Scripts", sample: "प्रेम", image: "/gallery/hindi-calligraphy.jpg" },
+  { title: "Boutique logo", category: "Logos", sample: "Zara Atelier", image: "/gallery/boutique-logo.jpg" },
+  { title: "Wedding place cards", category: "Wedding", sample: "Kabir · Isha", image: "/gallery/wedding-place-cards.jpg" },
+  { title: "Arabic Bismillah", category: "Scripts", sample: "بسم الله", image: "/gallery/arabic-bismillah.jpg" },
+  { title: "Framed quote", category: "Gifts", sample: "Do small things", image: "/gallery/quote-print.jpg" },
 ];
 
 // Real public Google reviews (from the business's Google Maps listing).

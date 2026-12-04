@@ -27,11 +27,13 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: `${site.name} — Handcrafted Calligraphy in New Delhi`,
     description: site.description,
+    images: [{ url: site.ogImage, width: 1200, height: 630, alt: site.name }],
   },
   twitter: {
     card: "summary_large_image",
     title: site.name,
     description: site.description,
+    images: [site.ogImage],
   },
   robots: { index: true, follow: true },
 };
@@ -70,6 +72,8 @@ const jsonLd = {
     reviewCount: site.reviewCount,
   },
   hasMap: site.mapsUrl,
+  image: [`${site.url}${site.profileImage}`, `${site.url}${site.ogImage}`],
+  priceRange: "₹₹",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

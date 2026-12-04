@@ -15,7 +15,7 @@ Everything (phone, address, hours, services, gallery, reviews, FAQ) is in **`lib
 ## Add real photos
 1. Put images in `public/gallery/` (e.g. `wedding-1.jpg`).
 2. In `lib/site.ts`, add `image: "/gallery/wedding-1.jpg"` to a gallery item.
-Items without an image show a hand-lettered placeholder.
+Items without an image show a hand-lettered placeholder. The current images are sample designs — swap them for real photos of Mohsin ji's work when available.
 
 The About section placeholder (`components/About.tsx`) can be swapped for a real studio photo too.
 
