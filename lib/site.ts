@@ -69,7 +69,7 @@ export const services = [
 // in that folder and add an item here.
 export const gallery: {
   title: string;
-  category: "Certificates" | "Logos" | "Personal" | "Wedding" | "Workshops";
+  category: "Certificates" | "Logos" | "Personal" | "Wedding" | "Workshops" | "Live events" | "Rewards";
   image: string;
   featured?: boolean; // the 6 photos shown under "All"
 }[] = [
@@ -93,14 +93,40 @@ export const gallery: {
   { title: "Letter in Hindi", category: "Personal", image: "/gallery/letter-hindi.jpg" },
   { title: "Scroll invitation", category: "Personal", image: "/gallery/scroll-invitation.jpg" },
   { title: "Hand-written personal note", category: "Personal", image: "/gallery/letter-personal-note.jpg" },
-  { title: "Framed poem, 'If' by Rudyard Kipling", category: "Personal", image: "/gallery/framed-poem-if.jpg", featured: true },
+  { title: "Framed poem, 'If' by Rudyard Kipling", category: "Personal", image: "/gallery/framed-poem-if.jpg" },
   { title: "Wedding envelope names", category: "Wedding", image: "/gallery/wedding-envelopes-names.jpg" },
-  { title: "Guest place cards", category: "Wedding", image: "/gallery/wedding-place-cards.jpg", featured: true },
+  { title: "Guest place cards", category: "Wedding", image: "/gallery/wedding-place-cards.jpg" },
   { title: "Family wedding envelopes", category: "Wedding", image: "/gallery/wedding-envelopes-family.jpg" },
   { title: "Names on printed wedding envelopes", category: "Wedding", image: "/gallery/wedding-printed-envelopes.jpg" },
   { title: "Names on a foil wedding card", category: "Wedding", image: "/gallery/wedding-foil-envelope.jpg", featured: true },
   { title: "Calligraphy workshop with Mohsin ji", category: "Workshops", image: "/gallery/workshop-whiteboard.jpg" },
   { title: "Hands-on calligraphy class", category: "Workshops", image: "/gallery/workshop-class.jpg", featured: true },
+  { title: "Workshop session at a studio", category: "Workshops", image: "/gallery/workshop-studio-session.jpg" },
+  { title: "Group class with students", category: "Workshops", image: "/gallery/workshop-group-class.jpg" },
+  { title: "Live demo on the whiteboard", category: "Workshops", image: "/gallery/workshop-whiteboard-demo.jpg" },
+  { title: "Lettering demo on the board", category: "Workshops", image: "/gallery/workshop-board-lettering.jpg" },
+  { title: "Workshop talk on calligraphy", category: "Workshops", image: "/gallery/workshop-talk.jpg" },
+  { title: "Writing names live at an event", category: "Live events", image: "/gallery/live-writing-at-event.jpg", featured: true },
+  { title: "PNEUMOCON 2026, Delhi", category: "Live events", image: "/gallery/live-pneumocon-2026.jpg" },
+  { title: "Name writing at the registration desk", category: "Live events", image: "/gallery/live-registration-desk.jpg" },
+  { title: "IRACON 2025", category: "Live events", image: "/gallery/live-iracon-2025.jpg" },
+  { title: "Calligraphy stall at an expo", category: "Live events", image: "/gallery/live-expo-stall.jpg" },
+  { title: "Writing guests' names on the spot", category: "Live events", image: "/gallery/live-names-table.jpg" },
+  { title: "Brand activation stall", category: "Live events", image: "/gallery/live-brand-activation.jpg" },
+  { title: "Names on bottles at a corporate event", category: "Live events", image: "/gallery/live-bottle-names.jpg" },
+  { title: "Personalised gifts for guests", category: "Live events", image: "/gallery/live-guest-gifts.jpg" },
+  { title: "Corporate event", category: "Live events", image: "/gallery/live-corporate-event.jpg" },
+  { title: "Certificate presented at an event", category: "Live events", image: "/gallery/live-certificate-handover.jpg" },
+  { title: "Certificate of appreciation at an event", category: "Live events", image: "/gallery/live-certificate-award.jpg" },
+  { title: "At an international event", category: "Live events", image: "/gallery/live-international-event.jpg" },
+  { title: "Honoured at the Mohsin Calligraphy stall", category: "Rewards", image: "/gallery/rewards-stall-honour.jpg" },
+  { title: "Recognition at Jashn-e-Urdu", category: "Rewards", image: "/gallery/rewards-jashn-e-urdu.jpg" },
+  { title: "Award on stage", category: "Rewards", image: "/gallery/rewards-stage-award.jpg" },
+  { title: "Felicitation", category: "Rewards", image: "/gallery/rewards-felicitation.jpg" },
+  { title: "Certificate of recognition", category: "Rewards", image: "/gallery/rewards-certificate.jpg" },
+  { title: "Appreciation letter from the CBI", category: "Rewards", image: "/gallery/rewards-cbi-letter.jpg", featured: true },
+  { title: "Thank-you letter from the High Commission of Singapore", category: "Rewards", image: "/gallery/rewards-singapore-high-commission.jpg" },
+  { title: "Appreciation certificate, New Delhi Bar Association", category: "Rewards", image: "/gallery/rewards-delhi-bar-association.jpg" },
 ];
 
 // Real public Google reviews (from the business's Google Maps listing).

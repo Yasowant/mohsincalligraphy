@@ -9,8 +9,14 @@ const highlights = [
   { value: "100%", label: "Handwritten" },
 ];
 
-const scripts = ["English cursive", "Urdu Nastaliq", "Arabic Naskh", "Hindi Devanagari"];
-const specialities = ["Certificate writing", "Logo design", "Wedding card writing", "Classes & workshops", "Live event calligraphy"];
+const specialities = [
+  "Certificate writing",
+  "Logo design",
+  "Personal commissions",
+  "Wedding card writing",
+  "Classes & workshops",
+  "Live event calligraphy",
+];
 
 export default function About() {
   return (
@@ -52,27 +58,15 @@ export default function About() {
             idea on WhatsApp to get started.
           </p>
 
-          <div className="mt-8 grid gap-6 sm:grid-cols-2">
-            <div>
-              <p className="text-xs uppercase tracking-[0.3em] text-maroon">Scripts</p>
-              <ul className="mt-3 flex flex-wrap gap-2">
-                {scripts.map((s) => (
-                  <li key={s} className="rounded-full border border-gold/40 px-3 py-1 text-sm text-ink/80">
-                    {s}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <p className="text-xs uppercase tracking-[0.3em] text-maroon">Speciality</p>
-              <ul className="mt-3 space-y-1 text-sm text-ink/80">
-                {specialities.map((s) => (
-                  <li key={s} className="flex items-center gap-2">
-                    <span className="h-1.5 w-1.5 rounded-full bg-gold" /> {s}
-                  </li>
-                ))}
-              </ul>
-            </div>
+          <div className="mt-8">
+            <p className="text-sm uppercase tracking-[0.3em] text-maroon">Speciality</p>
+            <ul className="mt-4 grid gap-x-8 gap-y-2 text-lg text-muted sm:grid-cols-2">
+              {specialities.map((s) => (
+                <li key={s} className="flex items-center gap-3">
+                  <span className="h-2 w-2 shrink-0 rounded-full bg-gold" /> {s}
+                </li>
+              ))}
+            </ul>
           </div>
 
           <dl className="mt-10 grid grid-cols-3 gap-6 border-t border-gold/30 pt-8">
@@ -94,7 +88,7 @@ export default function About() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-ink px-7 py-3 text-paper transition hover:bg-maroon"
             >
-              <WhatsAppIcon className="h-5 w-5" /> Talk to Mohsin ji
+              <WhatsAppIcon className="h-5 w-5" /> Talk to Mohd Mohsin
             </a>
             <a
               href={`tel:${site.phoneLink}`}

@@ -5,8 +5,12 @@ import { useEffect, useState } from "react";
 import { gallery, site } from "@/lib/site";
 import SectionHeading from "./SectionHeading";
 
-const categories = ["All", "Certificates", "Logos", "Personal", "Wedding", "Workshops"] as const;
-const labels: Record<string, string> = { Personal: "Personal commissions", Wedding: "Wedding cards" };
+const categories = ["All", "Certificates", "Logos", "Personal", "Wedding", "Workshops", "Live events", "Rewards"] as const;
+const labels: Record<string, string> = {
+  Personal: "Personal commissions",
+  Wedding: "Wedding cards",
+  Rewards: "Rewards & Recognition",
+};
 
 function Artwork({ item, large = false }: { item: (typeof gallery)[number]; large?: boolean }) {
   return (
@@ -46,7 +50,7 @@ export default function Gallery() {
         <SectionHeading
           eyebrow="Portfolio"
           title="A glimpse of our work"
-          subtitle="Real work from the studio: certificates, logos, personal commissions and wedding cards, all written by hand."
+          subtitle="Real work from the studio: certificates, logos, personal commissions, wedding cards, workshops, live events and the recognition it has earned."
         />
 
         <div className="mb-10 flex flex-wrap justify-center gap-2" role="tablist" aria-label="Filter gallery">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { site } from "@/lib/site";
 import { StarIcon, WhatsAppIcon } from "./Icons";
 
@@ -32,7 +33,7 @@ export default function Hero() {
         </defs>
       </svg>
 
-      <div className="relative mx-auto grid w-full max-w-7xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-12">
+      <div className="hero-grid relative mx-auto grid w-full max-w-7xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-12">
         <div className="lg:col-span-7">
           <a
             href={site.reviewUrl}
@@ -58,12 +59,12 @@ export default function Hero() {
             </span>
           </h1>
 
-          <p className="mt-8 max-w-xl text-lg leading-relaxed text-paper/70">
-            Hand-lettered wedding cards, name art, logos and keepsakes from a calligraphy studio in
-            Malviya Nagar, New Delhi. Each piece is written by hand, with care in every stroke.
+          <p className="hero-lead mt-8 max-w-xl text-lg leading-relaxed text-paper/70">
+            Certificates, logos, wedding cards, personal commissions, workshops and live events from a
+            calligraphy studio in Malviya Nagar, New Delhi. Each piece is written by hand, with care in every stroke.
           </p>
 
-          <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+          <div className="hero-ctas mt-10 flex flex-col gap-4 sm:flex-row">
             <a
               href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(
                 "Hello Mohsin ji, I'd like to enquire about a calligraphy order."
@@ -86,14 +87,15 @@ export default function Hero() {
         <div className="hidden items-center justify-center lg:col-span-5 lg:flex">
           <div className="relative">
             <div className="absolute -inset-6 rotate-3 rounded-sm border border-gold/30" />
-            <div className="paper-texture relative flex h-[440px] w-[340px] -rotate-2 flex-col items-center justify-center rounded-sm p-10 text-center shadow-2xl">
-              <p className="font-display text-xs uppercase tracking-[0.4em] text-muted">Together with their families</p>
-              <p className="mt-6 font-script text-6xl leading-tight text-ink">Aarav</p>
-              <p className="font-script text-3xl text-gold">&amp;</p>
-              <p className="font-script text-6xl leading-tight text-ink">Meera</p>
-              <div className="ornament-line my-6 w-32" />
-              <p className="font-display text-sm italic text-muted">request the pleasure of your company</p>
-              <p className="mt-6 font-display text-xs uppercase tracking-[0.4em] text-maroon">Save the date</p>
+            <div className="hero-frame relative aspect-[3/4] h-[460px] -rotate-2 overflow-hidden rounded-sm border-4 border-paper shadow-2xl">
+              <Image
+                src="/hero-mohsin.jpg"
+                alt={`Mohd Mohsin of ${site.name} writing calligraphy live at an event`}
+                fill
+                priority
+                sizes="360px"
+                className="object-cover"
+              />
             </div>
           </div>
         </div>
@@ -102,7 +104,7 @@ export default function Hero() {
       <a
         href="#about"
         aria-label="Scroll down"
-        className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-xs uppercase tracking-[0.3em] text-paper/40 sm:flex"
+        className="scroll-cue absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-xs uppercase tracking-[0.3em] text-paper/40 sm:flex"
       >
         Scroll
         <span className="h-10 w-px animate-pulse bg-gold/60" />
