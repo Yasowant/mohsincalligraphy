@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { gallery, site } from "@/lib/site";
 import SectionHeading from "./SectionHeading";
 
-const categories = ["All", "Wedding", "Names", "Logos", "Scripts", "Gifts"] as const;
+const categories = ["All", "Certificates", "Wedding", "Names", "Logos", "Scripts", "Gifts"] as const;
 
 function Artwork({ item, large = false }: { item: (typeof gallery)[number]; large?: boolean }) {
   if (item.image) {
@@ -15,7 +15,7 @@ function Artwork({ item, large = false }: { item: (typeof gallery)[number]; larg
         alt={`${item.title}: ${item.category.toLowerCase()} calligraphy by ${site.name}`}
         fill
         sizes={large ? "90vw" : "(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"}
-        className="object-cover"
+        className={large ? "object-contain" : "object-cover"}
       />
     );
   }
@@ -60,7 +60,7 @@ export default function Gallery() {
         <SectionHeading
           eyebrow="Portfolio"
           title="A glimpse of our work"
-          subtitle="Wedding cards, names, logos and scripts — each one unique, each one handwritten."
+          subtitle="Certificates, wedding cards, names, logos and scripts. Each one unique, each one handwritten."
         />
 
         <div className="mb-10 flex flex-wrap justify-center gap-2" role="tablist" aria-label="Filter gallery">
@@ -121,7 +121,7 @@ export default function Gallery() {
           aria-label={items[lightbox].title}
           onClick={() => setLightbox(null)}
         >
-          <div className="relative aspect-[4/5] w-full max-w-xl overflow-hidden rounded-sm shadow-2xl" onClick={(e) => e.stopPropagation()}>
+          <div className="relative h-[80vh] w-full max-w-4xl overflow-hidden rounded-sm" onClick={(e) => e.stopPropagation()}>
             <Artwork item={items[lightbox]} large />
           </div>
           <button

@@ -29,7 +29,7 @@ export const site = {
   reviewCount: 269,
   logo: "/logo-gold.png",
   logoDark: "/logo-dark.png",
-  profileImage: "/artist-profile.jpg",
+  profileImage: "/about-work.jpg",
   ogImage: "/og-image.jpg",
   instagram: "", // e.g. "https://www.instagram.com/..."
 };
@@ -71,10 +71,13 @@ export const services = [
 // and add an item here with `image: "/gallery/your-photo.jpg"`.
 export const gallery: {
   title: string;
-  category: "Wedding" | "Names" | "Logos" | "Scripts" | "Gifts";
+  category: "Certificates" | "Wedding" | "Names" | "Logos" | "Scripts" | "Gifts";
   sample: string;
   image?: string;
 }[] = [
+  { title: "Certificates of appreciation", category: "Certificates", sample: "Award names", image: "/gallery/certificates-appreciation-awards.jpg" },
+  { title: "Conference certificates (IRACON 2025)", category: "Certificates", sample: "Quiz master names", image: "/gallery/certificates-ira-quiz.jpg" },
+  { title: "Seminar invitation names", category: "Certificates", sample: "Guest names", image: "/gallery/certificates-seminar-invites.jpg" },
   { title: "Wedding invitation", category: "Wedding", sample: "Aarav & Meera", image: "/gallery/wedding-invitation.jpg" },
   { title: "Name frame", category: "Names", sample: "Ananya", image: "/gallery/name-frame.jpg" },
   { title: "Café wordmark", category: "Logos", sample: "Chai Story", image: "/gallery/cafe-wordmark.jpg" },

@@ -22,7 +22,7 @@ export default function About() {
             <div className="relative h-full overflow-hidden rounded-sm shadow-xl">
               <Image
                 src={site.profileImage}
-                alt={`The desk at ${site.name}: practice sheet in English, Urdu and Hindi scripts with ink pot and pen`}
+                alt={`Hand-written names on Indian Rheumatology Association certificates by ${site.name}`}
                 fill
                 sizes="(min-width:1024px) 28rem, 90vw"
                 className="object-cover"
@@ -30,7 +30,7 @@ export default function About() {
             </div>
             <figcaption className="absolute -bottom-6 left-6 right-6 rounded-sm border border-gold/30 bg-ink px-6 py-4 text-center shadow-lg">
               <p className="font-script text-3xl text-gold-light">Mohsin</p>
-              <p className="text-xs uppercase tracking-[0.3em] text-paper/60">Calligraphy artist · New Delhi</p>
+              <p className="whitespace-nowrap text-[10px] uppercase tracking-[0.2em] text-paper/60 sm:text-xs sm:tracking-[0.3em]">Calligraphy artist · New Delhi</p>
             </figcaption>
           </figure>
         </Reveal>
