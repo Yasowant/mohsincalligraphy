@@ -18,6 +18,10 @@ export const metadata: Metadata = {
     "Urdu calligraphy Delhi",
     "Hindi calligraphy",
     "Mohsin calligraphy",
+    "certificate calligraphy Delhi",
+    "calligraphy classes Delhi",
+    "calligraphy workshop Delhi",
+    "live event calligraphy",
   ],
   alternates: { canonical: "/" },
   openGraph: {

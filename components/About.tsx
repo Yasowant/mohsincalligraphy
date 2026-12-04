@@ -10,7 +10,7 @@ const highlights = [
 ];
 
 const scripts = ["English cursive", "Urdu Nastaliq", "Arabic Naskh", "Hindi Devanagari"];
-const specialities = ["Wedding cards & envelopes", "Name & monogram art", "Logos & wordmarks", "Live event writing"];
+const specialities = ["Certificate writing", "Logo design", "Wedding card writing", "Classes & workshops", "Live event calligraphy"];
 
 export default function About() {
   return (

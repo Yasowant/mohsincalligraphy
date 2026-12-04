@@ -5,7 +5,7 @@ export const site = {
   nameHindi: "मोहसिन'स कैलीग्राफी",
   tagline: "Handcrafted calligraphy for life's most beautiful moments",
   description:
-    "Mohsin's Calligraphy is a calligraphy artist studio in Malviya Nagar, New Delhi, creating handwritten wedding cards, name art, logos, invitations and personalised gifts.",
+    "Mohsin's Calligraphy is a calligraphy artist studio in Malviya Nagar, New Delhi, offering certificate writing, logo design, personal commissions, wedding card writing, calligraphy classes and workshops, and live event calligraphy.",
   url: "https://mohsincalligraphy.com",
   phoneDisplay: "+91 74289 78781",
   phoneLink: "+917428978781",
@@ -36,29 +36,29 @@ export const site = {
 
 export const services = [
   {
-    title: "Wedding Card Calligraphy",
-    text: "Hand-lettered names, envelopes and invitation suites that make your wedding stationery feel truly personal.",
-    icon: "rings",
+    title: "Certificate Writing",
+    text: "Names and details hand-written on certificates, awards and diplomas for schools, colleges, companies and events.",
+    icon: "certificate",
   },
   {
-    title: "Name & Monogram Art",
-    text: "Your name, a loved one's name or initials turned into a framed piece of art for the home or office.",
-    icon: "pen",
-  },
-  {
-    title: "Logo & Brand Lettering",
-    text: "Authentic hand-drawn logos and wordmarks for cafés, boutiques, startups and personal brands.",
+    title: "Logo Design",
+    text: "Hand-lettered logos and wordmarks for cafés, boutiques, startups and personal brands, delivered ready to use.",
     icon: "star",
   },
   {
-    title: "Arabic, Urdu & Hindi Scripts",
-    text: "Traditional scripts and verses written with care — perfect for gifts, décor and special occasions.",
-    icon: "script",
+    title: "Personal Commissions",
+    text: "Names, quotes, verses and keepsakes in English, Urdu, Arabic or Hindi, made to order as gifts or for your home.",
+    icon: "pen",
   },
   {
-    title: "Personalised Gifts",
-    text: "Custom quotes, anniversary pieces, certificates and keepsakes that people treasure for years.",
-    icon: "gift",
+    title: "Wedding Card Writing",
+    text: "Guest names, envelopes and invitation suites written by hand, so your wedding cards feel truly personal.",
+    icon: "rings",
+  },
+  {
+    title: "Calligraphy Classes & Workshops",
+    text: "Beginner and advanced classes, plus group workshops for schools, offices and private events.",
+    icon: "class",
   },
   {
     title: "Live Event Calligraphy",

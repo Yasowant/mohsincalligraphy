@@ -66,6 +66,23 @@ export const ServiceIcon = ({ name, className }: P & { name: string }) => {
           <path d="M10 38h28" strokeLinecap="round" />
         </svg>
       );
+    case "certificate":
+      return (
+        <svg {...common}>
+          <rect x="6" y="8" width="36" height="26" rx="2" />
+          <path d="M12 16h24M12 22h16" strokeLinecap="round" />
+          <circle cx="33" cy="32" r="5" />
+          <path d="M30 36l-2 7 5-3 5 3-2-7" />
+        </svg>
+      );
+    case "class":
+      return (
+        <svg {...common}>
+          <rect x="6" y="8" width="36" height="24" rx="2" />
+          <path d="M11 22c4-6 7 4 11-2s7-4 10 0" strokeLinecap="round" />
+          <path d="M16 32l-4 9M32 32l4 9M24 32v6" strokeLinecap="round" />
+        </svg>
+      );
     case "gift":
       return (
         <svg {...common}>
