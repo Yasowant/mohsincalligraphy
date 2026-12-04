@@ -65,39 +65,43 @@ export const services = [
   },
 ];
 
-// Gallery images live in /public/gallery. To add a real photo, drop it in that folder
-// and add an item here with `image: "/gallery/your-photo.jpg"`.
+// Gallery photos (all real work) live in /public/gallery. To add one, drop the photo
+// in that folder and add an item here.
 export const gallery: {
   title: string;
-  category: "Certificates" | "Wedding" | "Names" | "Logos" | "Scripts" | "Gifts";
-  sample: string;
-  image?: string;
+  category: "Certificates" | "Logos" | "Personal" | "Wedding";
+  image: string;
 }[] = [
-  { title: "Certificates of appreciation", category: "Certificates", sample: "Award names", image: "/gallery/certificates-appreciation-awards.jpg" },
-  { title: "Conference certificates (IRACON 2025)", category: "Certificates", sample: "Quiz master names", image: "/gallery/certificates-ira-quiz.jpg" },
-  { title: "Lokmat National Conclave certificates", category: "Certificates", sample: "Participant names", image: "/gallery/certificates-lokmat-conclave.jpg" },
-  { title: "Seminar invitation names", category: "Certificates", sample: "Guest names", image: "/gallery/certificates-seminar-invites.jpg" },
-  { title: "Wedding invitation", category: "Wedding", sample: "Aarav & Meera", image: "/gallery/wedding-invitation.jpg" },
-  { title: "Name frame", category: "Names", sample: "Ananya", image: "/gallery/name-frame.jpg" },
-  { title: "Café wordmark", category: "Logos", sample: "Chai Story", image: "/gallery/cafe-wordmark.jpg" },
-  { title: "Urdu verse", category: "Scripts", sample: "محبت", image: "/gallery/urdu-verse.jpg" },
-  { title: "Anniversary gift", category: "Gifts", sample: "Forever Yours", image: "/gallery/anniversary-gift.jpg" },
-  { title: "Envelope lettering", category: "Wedding", sample: "Mr. & Mrs. Kapoor", image: "/gallery/envelope-lettering.jpg" },
-  { title: "Family name plate", category: "Names", sample: "The Sharmas", image: "/gallery/family-name-plate.jpg" },
-  { title: "Hindi calligraphy", category: "Scripts", sample: "प्रेम", image: "/gallery/hindi-calligraphy.jpg" },
-  { title: "Boutique logo", category: "Logos", sample: "Zara Atelier", image: "/gallery/boutique-logo.jpg" },
-  { title: "Wedding place cards", category: "Wedding", sample: "Kabir · Isha", image: "/gallery/wedding-place-cards.jpg" },
-  { title: "Arabic Bismillah", category: "Scripts", sample: "بسم الله", image: "/gallery/arabic-bismillah.jpg" },
-  { title: "Framed quote", category: "Gifts", sample: "Do small things", image: "/gallery/quote-print.jpg" },
+  { title: "Certificates of appreciation", category: "Certificates", image: "/gallery/certificates-appreciation-awards.jpg" },
+  { title: "Conference certificates (IRACON 2025)", category: "Certificates", image: "/gallery/certificates-ira-quiz.jpg" },
+  { title: "Lokmat National Conclave certificates", category: "Certificates", image: "/gallery/certificates-lokmat-conclave.jpg" },
+  { title: "Seminar invitation names", category: "Certificates", image: "/gallery/certificates-seminar-invites.jpg" },
+  { title: "Einstellen.AI appreciation certificates", category: "Certificates", image: "/gallery/certificates-einstellen-ai.jpg" },
+  { title: "Anu Ka Josh logo", category: "Logos", image: "/gallery/logo-anu-ka-josh.jpg" },
+  { title: "Rooh Sukoon logo", category: "Logos", image: "/gallery/logo-rooh-sukoon.jpg" },
+  { title: "Flor Studio logo", category: "Logos", image: "/gallery/logo-flor-studio.jpg" },
+  { title: "Arabic calligraphy seal", category: "Logos", image: "/gallery/logo-arabic-seal.jpg" },
+  { title: "Mehfil-e-Guftagu logo", category: "Logos", image: "/gallery/logo-mehfil-e-guftagu.jpg" },
+  { title: "Welcome to India note", category: "Personal", image: "/gallery/letter-welcome-to-india.jpg" },
+  { title: "70 years celebration tribute", category: "Personal", image: "/gallery/letter-70-years-celebration.jpg" },
+  { title: "Personal letter", category: "Personal", image: "/gallery/letter-dear-ajay.jpg" },
+  { title: "Welcome letter with envelope", category: "Personal", image: "/gallery/letter-dear-veronika.jpg" },
+  { title: "Brand story for Panghat", category: "Personal", image: "/gallery/letter-panghat-story.jpg" },
+  { title: "Framed piece with Urdu border", category: "Personal", image: "/gallery/framed-urdu-border.jpg" },
+  { title: "Product story cards", category: "Personal", image: "/gallery/product-story-cards.jpg" },
+  { title: "Letter in Hindi", category: "Personal", image: "/gallery/letter-hindi.jpg" },
+  { title: "Scroll invitation", category: "Personal", image: "/gallery/scroll-invitation.jpg" },
+  { title: "Hand-written personal note", category: "Personal", image: "/gallery/letter-personal-note.jpg" },
+  { title: "Framed poem, 'If' by Rudyard Kipling", category: "Personal", image: "/gallery/framed-poem-if.jpg" },
+  { title: "Wedding envelope names", category: "Wedding", image: "/gallery/wedding-envelopes-names.jpg" },
+  { title: "Guest place cards", category: "Wedding", image: "/gallery/wedding-place-cards.jpg" },
+  { title: "Family wedding envelopes", category: "Wedding", image: "/gallery/wedding-envelopes-family.jpg" },
+  { title: "Names on printed wedding envelopes", category: "Wedding", image: "/gallery/wedding-printed-envelopes.jpg" },
+  { title: "Names on a foil wedding card", category: "Wedding", image: "/gallery/wedding-foil-envelope.jpg" },
 ];
 
 // Real public Google reviews (from the business's Google Maps listing).
 export const testimonials = [
-  {
-    name: "Yash N",
-    tag: "Calligraphy order",
-    text: "Got beautiful calligraphy done by Mohsin ji. The strokes were neat and elegant, and he paid great attention to every detail. Very humble and friendly person, and the work was delivered on time.",
-  },
   {
     name: "Diwakar Kumar",
     tag: "Custom piece",
@@ -122,6 +126,11 @@ export const testimonials = [
     name: "Anushka Saxena",
     tag: "Event calligraphy",
     text: "Their work was the talk of the evening, and I received countless compliments. Thank you for making our special day even more memorable!",
+  },
+  {
+    name: "Amit Kumar Bhontle",
+    tag: "Calligraphy order",
+    text: "The work is beautiful, clean, and very professionally done. The attention to detail and finishing is truly impressive.",
   },
 ];
 

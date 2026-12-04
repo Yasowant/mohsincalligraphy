@@ -5,32 +5,18 @@ import { useEffect, useState } from "react";
 import { gallery, site } from "@/lib/site";
 import SectionHeading from "./SectionHeading";
 
-const categories = ["All", "Certificates", "Wedding", "Names", "Logos", "Scripts", "Gifts"] as const;
+const categories = ["All", "Certificates", "Logos", "Personal", "Wedding"] as const;
+const labels: Record<string, string> = { Personal: "Personal commissions", Wedding: "Wedding cards" };
 
 function Artwork({ item, large = false }: { item: (typeof gallery)[number]; large?: boolean }) {
-  if (item.image) {
-    return (
-      <Image
-        src={item.image}
-        alt={`${item.title}: ${item.category.toLowerCase()} calligraphy by ${site.name}`}
-        fill
-        sizes={large ? "90vw" : "(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"}
-        className={large ? "object-contain" : "object-cover"}
-      />
-    );
-  }
-  const isUrdu = /[؀-ۿ]/.test(item.sample);
-  const isHindi = /[ऀ-ॿ]/.test(item.sample);
-  const font = isUrdu ? "font-urdu leading-[2]" : isHindi ? "font-display font-semibold" : "font-script";
   return (
-    <div className="paper-texture flex h-full w-full items-center justify-center p-8">
-      <span
-        className={`${font} text-center text-ink ${large ? "text-6xl sm:text-8xl" : "text-5xl"}`}
-        lang={isUrdu ? "ur" : isHindi ? "hi" : "en"}
-      >
-        {item.sample}
-      </span>
-    </div>
+    <Image
+      src={item.image}
+      alt={`${item.title}: ${item.category.toLowerCase()} calligraphy by ${site.name}`}
+      fill
+      sizes={large ? "90vw" : "(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"}
+      className={large || item.category === "Logos" ? "object-contain" : "object-cover"}
+    />
   );
 }
 
@@ -60,7 +46,7 @@ export default function Gallery() {
         <SectionHeading
           eyebrow="Portfolio"
           title="A glimpse of our work"
-          subtitle="Certificates, wedding cards, names, logos and scripts. Each one unique, each one handwritten."
+          subtitle="Real work from the studio: certificates, logos, personal commissions and wedding cards, all written by hand."
         />
 
         <div className="mb-10 flex flex-wrap justify-center gap-2" role="tablist" aria-label="Filter gallery">
@@ -77,7 +63,7 @@ export default function Gallery() {
                 active === c ? "bg-ink text-paper" : "border border-ink/15 text-ink/70 hover:border-gold hover:text-ink"
               }`}
             >
-              {c}
+              {labels[c] ?? c}
             </button>
           ))}
         </div>
@@ -90,7 +76,7 @@ export default function Gallery() {
               className="group relative aspect-[4/5] overflow-hidden rounded-sm border border-gold/25 text-left shadow-sm transition hover:shadow-xl"
               aria-label={`Open ${item.title}`}
             >
-              <div className="absolute inset-0 transition duration-500 group-hover:scale-105">
+              <div className={`absolute inset-0 transition duration-500 group-hover:scale-105 ${item.category === "Logos" ? "bg-white p-4" : ""}`}>
                 <Artwork item={item} />
               </div>
               <div className="absolute inset-x-0 bottom-0 translate-y-2 bg-gradient-to-t from-ink/85 to-transparent p-5 opacity-0 transition group-hover:translate-y-0 group-hover:opacity-100">
