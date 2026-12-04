@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { gallery, site } from "@/lib/site";
 import SectionHeading from "./SectionHeading";
 
-const categories = ["All", "Certificates", "Logos", "Personal", "Wedding"] as const;
+const categories = ["All", "Certificates", "Logos", "Personal", "Wedding", "Workshops"] as const;
 const labels: Record<string, string> = { Personal: "Personal commissions", Wedding: "Wedding cards" };
 
 function Artwork({ item, large = false }: { item: (typeof gallery)[number]; large?: boolean }) {
@@ -23,7 +23,7 @@ function Artwork({ item, large = false }: { item: (typeof gallery)[number]; larg
 export default function Gallery() {
   const [active, setActive] = useState<(typeof categories)[number]>("All");
   const [lightbox, setLightbox] = useState<number | null>(null);
-  const items = active === "All" ? gallery : gallery.filter((g) => g.category === active);
+  const items = active === "All" ? gallery.filter((g) => g.featured) : gallery.filter((g) => g.category === active);
 
   useEffect(() => {
     if (lightbox === null) return;
@@ -86,7 +86,13 @@ export default function Gallery() {
             </button>
           ))}
         </div>
-        <p className="mt-12 text-center text-muted">
+        {active === "All" && (
+          <p className="mt-8 text-center text-sm text-muted">
+            Showing a few favourites. Pick a category above to see all {gallery.length} photos.
+          </p>
+        )}
+
+        <p className="mt-6 text-center text-muted">
           Want more designs, or something made just for you?{" "}
           <a
             href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hello Mohsin ji, please share more samples of your calligraphy work.")}`}

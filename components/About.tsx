@@ -22,7 +22,7 @@ export default function About() {
             <div className="relative h-full overflow-hidden rounded-sm shadow-xl">
               <Image
                 src={site.profileImage}
-                alt={`Hand-written names on Indian Rheumatology Association certificates by ${site.name}`}
+                alt={`Mohsin ji of ${site.name} writing calligraphy on a whiteboard at a workshop`}
                 fill
                 sizes="(min-width:1024px) 28rem, 90vw"
                 className="object-cover"

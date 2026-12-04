@@ -27,7 +27,7 @@ export const site = {
   reviewCount: 271,
   logo: "/logo-gold.png",
   logoDark: "/logo-dark.png",
-  profileImage: "/about-work.jpg",
+  profileImage: "/about-mohsin.jpg",
   ogImage: "/og-image.jpg",
   instagram: "", // e.g. "https://www.instagram.com/..."
 };
@@ -69,16 +69,17 @@ export const services = [
 // in that folder and add an item here.
 export const gallery: {
   title: string;
-  category: "Certificates" | "Logos" | "Personal" | "Wedding";
+  category: "Certificates" | "Logos" | "Personal" | "Wedding" | "Workshops";
   image: string;
+  featured?: boolean; // the 6 photos shown under "All"
 }[] = [
-  { title: "Certificates of appreciation", category: "Certificates", image: "/gallery/certificates-appreciation-awards.jpg" },
+  { title: "Certificates of appreciation", category: "Certificates", image: "/gallery/certificates-appreciation-awards.jpg", featured: true },
   { title: "Conference certificates (IRACON 2025)", category: "Certificates", image: "/gallery/certificates-ira-quiz.jpg" },
   { title: "Lokmat National Conclave certificates", category: "Certificates", image: "/gallery/certificates-lokmat-conclave.jpg" },
   { title: "Seminar invitation names", category: "Certificates", image: "/gallery/certificates-seminar-invites.jpg" },
   { title: "Einstellen.AI appreciation certificates", category: "Certificates", image: "/gallery/certificates-einstellen-ai.jpg" },
   { title: "Anu Ka Josh logo", category: "Logos", image: "/gallery/logo-anu-ka-josh.jpg" },
-  { title: "Rooh Sukoon logo", category: "Logos", image: "/gallery/logo-rooh-sukoon.jpg" },
+  { title: "Rooh Sukoon logo", category: "Logos", image: "/gallery/logo-rooh-sukoon.jpg", featured: true },
   { title: "Flor Studio logo", category: "Logos", image: "/gallery/logo-flor-studio.jpg" },
   { title: "Arabic calligraphy seal", category: "Logos", image: "/gallery/logo-arabic-seal.jpg" },
   { title: "Mehfil-e-Guftagu logo", category: "Logos", image: "/gallery/logo-mehfil-e-guftagu.jpg" },
@@ -92,12 +93,14 @@ export const gallery: {
   { title: "Letter in Hindi", category: "Personal", image: "/gallery/letter-hindi.jpg" },
   { title: "Scroll invitation", category: "Personal", image: "/gallery/scroll-invitation.jpg" },
   { title: "Hand-written personal note", category: "Personal", image: "/gallery/letter-personal-note.jpg" },
-  { title: "Framed poem, 'If' by Rudyard Kipling", category: "Personal", image: "/gallery/framed-poem-if.jpg" },
+  { title: "Framed poem, 'If' by Rudyard Kipling", category: "Personal", image: "/gallery/framed-poem-if.jpg", featured: true },
   { title: "Wedding envelope names", category: "Wedding", image: "/gallery/wedding-envelopes-names.jpg" },
-  { title: "Guest place cards", category: "Wedding", image: "/gallery/wedding-place-cards.jpg" },
+  { title: "Guest place cards", category: "Wedding", image: "/gallery/wedding-place-cards.jpg", featured: true },
   { title: "Family wedding envelopes", category: "Wedding", image: "/gallery/wedding-envelopes-family.jpg" },
   { title: "Names on printed wedding envelopes", category: "Wedding", image: "/gallery/wedding-printed-envelopes.jpg" },
-  { title: "Names on a foil wedding card", category: "Wedding", image: "/gallery/wedding-foil-envelope.jpg" },
+  { title: "Names on a foil wedding card", category: "Wedding", image: "/gallery/wedding-foil-envelope.jpg", featured: true },
+  { title: "Calligraphy workshop with Mohsin ji", category: "Workshops", image: "/gallery/workshop-whiteboard.jpg" },
+  { title: "Hands-on calligraphy class", category: "Workshops", image: "/gallery/workshop-class.jpg", featured: true },
 ];
 
 // Real public Google reviews (from the business's Google Maps listing).
