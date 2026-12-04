@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { site } from "@/lib/site";
 import { WhatsAppIcon } from "./Icons";
@@ -31,9 +32,8 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
-        <a href="#top" className="flex items-baseline gap-2" onClick={() => setOpen(false)}>
-          <span className="font-script text-3xl text-gold-light">Mohsin&apos;s</span>
-          <span className="font-display text-sm uppercase tracking-[0.2em] text-paper sm:text-lg sm:tracking-[0.3em]">Calligraphy</span>
+        <a href="#top" className="flex items-center" onClick={() => setOpen(false)} aria-label={`${site.name} home`}>
+          <Image src={site.logo} alt={site.name} width={1147} height={438} priority className="h-14 w-auto sm:h-16" />
         </a>
 
         <ul className="hidden items-center gap-8 lg:flex">

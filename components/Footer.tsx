@@ -1,12 +1,12 @@
+import Image from "next/image";
 import { site } from "@/lib/site";
 
 export default function Footer() {
   return (
     <footer className="bg-ink py-14 text-paper/60">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-5 text-center sm:px-8">
-        <a href="#top" className="flex items-baseline gap-2">
-          <span className="font-script text-4xl text-gold-light">Mohsin&apos;s</span>
-          <span className="font-display text-lg uppercase tracking-[0.3em] text-paper">Calligraphy</span>
+        <a href="#top" aria-label={`${site.name} home`}>
+          <Image src={site.logo} alt={site.name} width={1147} height={438} className="h-24 w-auto sm:h-28" />
         </a>
         <p className="font-display text-lg">{site.nameHindi}</p>
         <div className="ornament-line w-48" />

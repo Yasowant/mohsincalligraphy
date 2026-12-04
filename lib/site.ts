@@ -27,6 +27,8 @@ export const site = {
   hours: "Open till 10:00 PM · call to confirm timings",
   rating: 4.9,
   reviewCount: 269,
+  logo: "/logo-gold.png",
+  logoDark: "/logo-dark.png",
   profileImage: "/artist-profile.jpg",
   ogImage: "/og-image.jpg",
   instagram: "", // e.g. "https://www.instagram.com/..."

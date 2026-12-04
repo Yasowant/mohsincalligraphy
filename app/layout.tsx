@@ -72,6 +72,7 @@ const jsonLd = {
     reviewCount: site.reviewCount,
   },
   hasMap: site.mapsUrl,
+  logo: `${site.url}${site.logoDark}`,
   image: [`${site.url}${site.profileImage}`, `${site.url}${site.ogImage}`],
   priceRange: "₹₹",
 };
